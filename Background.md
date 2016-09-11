@@ -56,7 +56,7 @@ _Looking at the GIF spec sheet can cause a similar reaction._
 
 Wikipedia is my savior. People have been making GIFs for years but they rarely see the underlying structure of the file. I need to write this from scratch so I need the basics. There’s a header to start every file. Cool. There’s a description of how big the image is. That’s useful. Then there’s a “global color table?” Okay... A header for the beginning of an image and then, oh no, a bunch of compressed data that’s supposed to be the pixel data. Crap. I was hoping that I could avoid all compression because it just makes things more complicated. But wait! What’s that little section in Wikipedia about uncompressed GIFs? That makes me excited. Except it’s just using the compression and tricking it into not compressing it. Darn. So I still need to learn how this compression thing works and how we’re going to need to format our data. But that’s a Cthulhu-sized problem so we’ll save that for next week. For now, I'll just show you a pretty picture:
 
-<img src="http://i.imgur.com/fRhUYIq.gif" width="480">
+<img src="http://i.imgur.com/fRhUYIq.gif" width="480">  
 _Could be modern art? It could have been larger but these files are relatively large and I don't want to hurt anyone's phone._
 
 Next week might be a little more technical as we get up close and personal with compression but more pretty pictures are sure to follow.
